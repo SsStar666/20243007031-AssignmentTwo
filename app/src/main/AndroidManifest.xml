@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/img_wackamole_banner"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WhackAMole">
+
+        <!-- Entry point of the application: shows the banner and the two navigation buttons. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            noHistory = "true" so that the finished game is removed from the back stack:
+            pressing back from PlayerActivity / LeaderboardActivity returns to MainActivity,
+            matching the UML state diagram.
+        -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

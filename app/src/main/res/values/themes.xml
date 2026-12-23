@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Material 3 light theme with no action bar, matching the target screenshots.
+        The primary colour is the Material 3 baseline purple (#6750A4).
+    -->
+    <style name="Theme.WhackAMole" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>

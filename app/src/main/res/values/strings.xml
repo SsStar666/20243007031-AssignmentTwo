@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Whack-A-Mole</string>
+
+    <!-- MainActivity -->
+    <string name="play_game">Play Game</string>
+    <string name="leaderboard">Leaderboard</string>
+
+    <!-- GameActivity -->
+    <string name="timer_zero">Timer: 0</string>
+    <string name="score_zero">Score: 0</string>
+    <string name="timer_format">Timer: %1$d</string>
+    <string name="score_format">Score: %1$d</string>
+
+    <!-- PlayerActivity -->
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="submit">Submit</string>
+    <string name="enter_name_warning">Please enter your name</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+
+    <!-- LeaderboardActivity -->
+    <string name="leaderboard_row">%1$s scored:</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_banner">Whack-A-Mole banner</string>
+    <string name="cd_title">Whack-A-Mole title</string>
+    <string name="cd_mole_hole">Mole hole</string>
+    <string name="cd_avatar">Player avatar</string>
+</resources>
